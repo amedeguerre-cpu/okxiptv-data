@@ -5,14 +5,14 @@
   "version": "2026-11-17"
  },
  "ae": {
-  "bytes": 3769,
-  "sha256": "60643325b14f3752528b8daf3a11e46ee5f0bcae85be92bce08fac82b5e3ca1a",
-  "version": "2026-11-17"
+  "bytes": 3883,
+  "sha256": "2189b8b1d3e1c3ebed1ccc879d51849c17e68e1f1afb8cdd342b27519b8032b8",
+  "version": "2026-12-04"
  },
  "af": {
-  "bytes": 1342,
-  "sha256": "7a4a9ffe660bfa7c4a861b5550c4c3dbf8d3c42231b972e1451828609fb80e10",
-  "version": "2026-11-17"
+  "bytes": 1378,
+  "sha256": "12ffacec87aedb37b321e91b170dd5018f36fbaeec6d6827bce7d87cd1270f7c",
+  "version": "2026-12-04"
  },
  "ag": {
   "bytes": 259,
@@ -40,9 +40,9 @@
   "version": "2026-11-17"
  },
  "ar": {
-  "bytes": 12636,
-  "sha256": "db048d8867d4ac5799567695186ba98321b5170ab97159a2b0f1ba88830877f4",
-  "version": "2026-11-17"
+  "bytes": 12668,
+  "sha256": "73caabdddb856cb47d95e0b1f6bd37852330aa7231619ddbb7d3e77fe48d6160",
+  "version": "2026-12-04"
  },
  "as": {
   "bytes": 436,
@@ -70,9 +70,9 @@
   "version": "2026-11-17"
  },
  "az": {
-  "bytes": 1211,
-  "sha256": "8a515505185f24e53859e0465b02db22f87ebacc5a6862bc73e33756b40926a7",
-  "version": "2026-11-17"
+  "bytes": 1236,
+  "sha256": "cf8cd050325f8fb72b4f2d0e2387189728d8fcd8771d948c5f69e94b4453016e",
+  "version": "2026-12-04"
  },
  "ba": {
   "bytes": 2728,
@@ -85,9 +85,9 @@
   "version": "2026-11-17"
  },
  "bd": {
-  "bytes": 2287,
-  "sha256": "4e8308077f8c51e4ae452cd5ee7cc28e4300f54398a405984a31c05bfea83552",
-  "version": "2026-11-17"
+  "bytes": 2314,
+  "sha256": "14d1d6383215c0078ea2af7ee4d6f27769a830d28131b08d2f560bb0abd9cac9",
+  "version": "2026-12-04"
  },
  "be": {
   "bytes": 3475,
@@ -100,9 +100,9 @@
   "version": "2026-11-17"
  },
  "bg": {
-  "bytes": 3433,
-  "sha256": "204ba8d38ddaf302bc10e134bffc7a0fdf7a31b0104a09b9c4b3de608a1d683b",
-  "version": "2026-11-17"
+  "bytes": 3460,
+  "sha256": "fa800d5431efd173faf3f0957a9a47371b1281104d9dfa8fc6b9ce5dc86b2aa3",
+  "version": "2026-12-04"
  },
  "bh": {
   "bytes": 240,
@@ -130,9 +130,9 @@
   "version": "2026-11-17"
  },
  "bo": {
-  "bytes": 6647,
-  "sha256": "1f0241ef39e2ed83c52f2c12fae56f508118021351d2bfb81362803d638f287c",
-  "version": "2026-11-17"
+  "bytes": 6891,
+  "sha256": "114446c5626ebc12addf92aec5e5c41688168b3e0f9069fc5eac0e1591384553",
+  "version": "2026-12-04"
  },
  "bq": {
   "bytes": 353,
@@ -140,9 +140,9 @@
   "version": "2026-11-17"
  },
  "br": {
-  "bytes": 18144,
-  "sha256": "8f54394091004d946e41cb3f7c81b9bd41625f735582c3302d236e0d6a5c113a",
-  "version": "2026-11-17"
+  "bytes": 18348,
+  "sha256": "bc56d447463e57beee22a515ef194904f7ce5587e366bb92f966fd7d1b1cec22",
+  "version": "2026-12-04"
  },
  "bs": {
   "bytes": 508,
@@ -170,14 +170,14 @@
   "version": "2026-11-17"
  },
  "ca": {
-  "bytes": 13489,
-  "sha256": "824c7df9417d05fe5e678e4c924d69d42f0e28962edb43a81d8e9c302d3a0522",
-  "version": "2026-11-17"
+  "bytes": 13367,
+  "sha256": "3d48c42254b23d761a3337ef139967d64ea6b4d41e949f0d0ee343eb68b4da5a",
+  "version": "2026-12-04"
  },
  "cd": {
-  "bytes": 4202,
-  "sha256": "0cb884e5cb9ec437d6890cd05ef3c2f1058ebf9678c6f2a349248d0859e62698",
-  "version": "2026-11-17"
+  "bytes": 4216,
+  "sha256": "dc9471a8604aef3da934660d02233a121a28d800a61e5bd0ad347b3f65794b57",
+  "version": "2026-12-04"
  },
  "cf": {
   "bytes": 213,
@@ -190,9 +190,9 @@
   "version": "2026-11-17"
  },
  "ch": {
-  "bytes": 3640,
-  "sha256": "c57499cea77c679ddb3162d2457f17991d30ce9b10ab5791426a21eed665b6da",
-  "version": "2026-11-17"
+  "bytes": 3797,
+  "sha256": "047278f07965a0beb1fb66bd58efacf96264b0f75c172b4831429cfb4e3f88b4",
+  "version": "2026-12-04"
  },
  "ci": {
   "bytes": 1752,
@@ -205,9 +205,9 @@
   "version": "2026-11-17"
  },
  "cl": {
-  "bytes": 11003,
-  "sha256": "cfa04555fde6ae5bc4a3533c37af29b9a82f87e314606ce164dd2d3dd2ff7690",
-  "version": "2026-11-17"
+  "bytes": 11087,
+  "sha256": "0b535a6bff81efc5afe54785efe82d730953ec6a574227fe28eb72d16df6cbdd",
+  "version": "2026-12-04"
  },
  "cm": {
   "bytes": 2924,
@@ -215,14 +215,14 @@
   "version": "2026-11-17"
  },
  "cn": {
-  "bytes": 18338,
-  "sha256": "7dd7d7703bfb97d6f16887d2bf4f44d984c325a3961f46069acb5065bd7f1ae5",
-  "version": "2026-11-17"
+  "bytes": 18434,
+  "sha256": "5c4680852e0c37bfa531630ba2fb484e9cfb684b0a2387139c9ead1f7f42be9b",
+  "version": "2026-12-04"
  },
  "co": {
-  "bytes": 11660,
-  "sha256": "87ff119e802634140b00a41d4c9de2c31c88787578f91624350554532a0774ae",
-  "version": "2026-11-17"
+  "bytes": 11671,
+  "sha256": "fdd88369cab4c5d57e07f77e4e7d8d3adce519a256bb02e7f0aaa35b35cc8c5d",
+  "version": "2026-12-04"
  },
  "cr": {
   "bytes": 3329,
@@ -230,9 +230,9 @@
   "version": "2026-11-17"
  },
  "cu": {
-  "bytes": 1125,
-  "sha256": "121c6965e139b004db2c4f8d8fa26c0b338a49cf680d10609de3a25ced89d754",
-  "version": "2026-11-17"
+  "bytes": 1103,
+  "sha256": "f5c16b70c4022abcdcc8d06562be3444069f965308b483c75d1bbc4cdb945a36",
+  "version": "2026-12-04"
  },
  "cv": {
   "bytes": 416,
@@ -250,14 +250,14 @@
   "version": "2026-11-17"
  },
  "cz": {
-  "bytes": 4145,
-  "sha256": "a9fb0855f7d766fe8b0c6a69a83c3d38ed0eb06197c9f6d6ce17284df4201dc2",
-  "version": "2026-11-17"
+  "bytes": 4284,
+  "sha256": "367b15dda427867a23e32284f6a5e5d0005239b148835e4267de1d9cd42faeb2",
+  "version": "2026-12-04"
  },
  "de": {
-  "bytes": 19620,
-  "sha256": "fb64cafd9a4a6080021752812bb6e971ad7626f47b4fb2b36884fa758c109952",
-  "version": "2026-11-17"
+  "bytes": 19145,
+  "sha256": "18f2c4f84d0be95c8048343612fbfcee4c3a24b2374d7b9692e38e24a9ec54b5",
+  "version": "2026-12-04"
  },
  "dj": {
   "bytes": 316,
@@ -275,9 +275,9 @@
   "version": "2026-11-17"
  },
  "do": {
-  "bytes": 7558,
-  "sha256": "de109d773ed0727f013f8678ed600609a5e1e314a43358551919e715b53ae3a3",
-  "version": "2026-11-17"
+  "bytes": 7698,
+  "sha256": "3a28768624bfbfb559aaf726c1fe3458a26c04ee0c543c5e3f24ece5a13c9d13",
+  "version": "2026-12-04"
  },
  "dz": {
   "bytes": 1597,
@@ -290,9 +290,9 @@
   "version": "2026-11-17"
  },
  "ee": {
-  "bytes": 1777,
-  "sha256": "a112b07fba8126effa5c05a42edd51f73eb89ae1d0514c302cf018bf00423d93",
-  "version": "2026-11-17"
+  "bytes": 1812,
+  "sha256": "c06b86f717a9e34fa7b1aa979e987d10c36ff021ada8d3d69ecfcdfc05d96312",
+  "version": "2026-12-04"
  },
  "eg": {
   "bytes": 2925,
@@ -310,9 +310,9 @@
   "version": "2026-11-17"
  },
  "es": {
-  "bytes": 14772,
-  "sha256": "3d215c10b66ee884bd95cbe645936c91a8fbcf58a156bd368ebe11f7a51e091e",
-  "version": "2026-11-17"
+  "bytes": 14889,
+  "sha256": "99bcc6c5ef6b61aee10e2889540f9b6a1d5de2e4a7160e9f92085d5d4fbfb2dc",
+  "version": "2026-12-04"
  },
  "et": {
   "bytes": 2513,
@@ -345,9 +345,9 @@
   "version": "2026-11-17"
  },
  "fr": {
-  "bytes": 13196,
-  "sha256": "f8f0ef19950a9b996d6af1e6c6bcde037d3490eae93650cffd1bbfcd4c8b13ba",
-  "version": "2026-11-17"
+  "bytes": 13354,
+  "sha256": "34c44a8f42a97aeaf269550e5f85a7e7b1b00b894597eb75f587d5da400d153e",
+  "version": "2026-12-04"
  },
  "ga": {
   "bytes": 602,
@@ -370,9 +370,9 @@
   "version": "2026-11-17"
  },
  "gh": {
-  "bytes": 4065,
-  "sha256": "aecefdb36ca03959bb89a52b89bc20905bda6e5c54237f01af04671c5d3bd31e",
-  "version": "2026-11-17"
+  "bytes": 4131,
+  "sha256": "a2b877e2b2042febca579a771df5399b408108bea166b6d5709b34e3454610c2",
+  "version": "2026-12-04"
  },
  "gi": {
   "bytes": 166,
@@ -395,9 +395,9 @@
   "version": "2026-11-17"
  },
  "gp": {
-  "bytes": 470,
-  "sha256": "c25745a88bebf185cb6acd25087dce65add4569768247877d097c8bf712bf963",
-  "version": "2026-11-17"
+  "bytes": 496,
+  "sha256": "1663a1a19304ddafa664dd040e0758f7d5e6eb36ed1dbf5091588e5dbb4a6d4b",
+  "version": "2026-12-04"
  },
  "gq": {
   "bytes": 331,
@@ -405,14 +405,14 @@
   "version": "2026-11-17"
  },
  "gr": {
-  "bytes": 6032,
-  "sha256": "28357f28016ac225aaf3d1e69e31f11483c60a2a4799cdcf2152f2147fa530e1",
-  "version": "2026-11-17"
+  "bytes": 6137,
+  "sha256": "180e6da5e3b2f5d8a2fec5289edcabf374cf81691cd0020adce3bd3138771c69",
+  "version": "2026-12-04"
  },
  "gt": {
-  "bytes": 4259,
-  "sha256": "17b57f17f6d8451d58efbe66e722dccbfc479c37167fc18f778f1aeae6322bd6",
-  "version": "2026-11-17"
+  "bytes": 4628,
+  "sha256": "94b9a382f35050cbc02840b025aadb9cedc8d63b1f216602c7fc915060feeccb",
+  "version": "2026-12-04"
  },
  "gu": {
   "bytes": 495,
@@ -430,9 +430,9 @@
   "version": "2026-11-17"
  },
  "hk": {
-  "bytes": 3602,
-  "sha256": "92d62b692ea5f6eb6517594b9f8f5859abfaab18a7178d981675da47b15c77d1",
-  "version": "2026-11-17"
+  "bytes": 3571,
+  "sha256": "f8125cf927a20d1d4c5a8afe3f06fbadc0eadb8c4d07f14b369c299aab9d7287",
+  "version": "2026-12-04"
  },
  "hn": {
   "bytes": 3958,
@@ -445,9 +445,9 @@
   "version": "2026-11-17"
  },
  "ht": {
-  "bytes": 1479,
-  "sha256": "6a2f8ede0a35250bfab7308a4ad3a4237f7000c84141206609dfddba566811bb",
-  "version": "2026-11-17"
+  "bytes": 1502,
+  "sha256": "43cf2ac84e19ae29e16a72868fc2a302349face7ac815d01bda770b270d4ef96",
+  "version": "2026-12-04"
  },
  "hu": {
   "bytes": 4779,
@@ -455,9 +455,9 @@
   "version": "2026-11-17"
  },
  "id": {
-  "bytes": 8231,
-  "sha256": "a549cd27761973b65a430f39a8797f34325021991730ad099f1b2a2c686b0996",
-  "version": "2026-11-17"
+  "bytes": 8200,
+  "sha256": "e6bdbd2d622b569d78ad41957fd63de03e9952d7335af4cabc3d625c99d3113f",
+  "version": "2026-12-04"
  },
  "ie": {
   "bytes": 2208,
@@ -465,19 +465,19 @@
   "version": "2026-11-17"
  },
  "il": {
-  "bytes": 3962,
-  "sha256": "a0de283b662ddc7e6ae3a2b8bab2c32934227105a3784d9ac9d11719260b3a88",
-  "version": "2026-11-17"
+  "bytes": 4028,
+  "sha256": "750a54399ac3e8a1c92a2f7f6c4651e59f11f721175f9c9ef575ba009ab17499",
+  "version": "2026-12-04"
  },
  "in": {
-  "bytes": 36813,
-  "sha256": "da899785ff5c42b1c2cd8b580906ccda6f2c7e0ef4979df4cf905706b1757d43",
-  "version": "2026-11-17"
+  "bytes": 40997,
+  "sha256": "88756a1f38f1d29da55e6c33f585a1f7e934a20cc1ba10a4c054b68500418a1f",
+  "version": "2026-12-04"
  },
  "iq": {
-  "bytes": 3415,
-  "sha256": "01e3cd83523133f308544e862e02861f353e714f14e62b00391638f47659fd88",
-  "version": "2026-11-17"
+  "bytes": 3445,
+  "sha256": "a3a2490cf41b2408d7969d2496840ce5f02b27f43f6b115411caa4ace30f710e",
+  "version": "2026-12-04"
  },
  "ir": {
   "bytes": 4881,
@@ -490,9 +490,9 @@
   "version": "2026-11-17"
  },
  "it": {
-  "bytes": 12605,
-  "sha256": "585a55164b7b12bc0ff515889a1a53903cc35d5ca0f2e24020730f02fb24593e",
-  "version": "2026-11-17"
+  "bytes": 12631,
+  "sha256": "74b83375cf5fa3fac70446176282c20e05d64481885ec35b0454cb250fe0df09",
+  "version": "2026-12-04"
  },
  "jm": {
   "bytes": 991,
@@ -520,9 +520,9 @@
   "version": "2026-11-17"
  },
  "kh": {
-  "bytes": 1106,
-  "sha256": "b0d57db7253340925f903c1611eb7b8a7b30395b8374d941350d8f50ec4a225c",
-  "version": "2026-11-17"
+  "bytes": 1173,
+  "sha256": "91aa1b57053539bde7426b416043945b5e5829eca532c27d7f1f5f5010619d14",
+  "version": "2026-12-04"
  },
  "ki": {
   "bytes": 173,
@@ -560,9 +560,9 @@
   "version": "2026-11-17"
  },
  "kz": {
-  "bytes": 2816,
-  "sha256": "953a065dd7cbc3147d8f744df209864e009124dd99fee731504801d07d4e0402",
-  "version": "2026-11-17"
+  "bytes": 3146,
+  "sha256": "af4485a870604d2a2023cc3464a88eb06feedd80b2230a2aa60b6d679c052aa0",
+  "version": "2026-12-04"
  },
  "la": {
   "bytes": 703,
@@ -585,9 +585,9 @@
   "version": "2026-11-17"
  },
  "lk": {
-  "bytes": 2057,
-  "sha256": "740ed31992ab1d148d64404e70f227fe2360aa382bb8f23c7464e9d5d18feaaa",
-  "version": "2026-11-17"
+  "bytes": 2091,
+  "sha256": "38d09e4057e51c1a0b5ac9c2b20d17382dffdef42bc999c42b99c8d7a74eb3fc",
+  "version": "2026-12-04"
  },
  "lr": {
   "bytes": 629,
@@ -630,14 +630,14 @@
   "version": "2026-11-17"
  },
  "md": {
-  "bytes": 1479,
-  "sha256": "17b3d37609b6363e21769de2dcecc04f73598b2fedac42353d96fd2d91d134df",
-  "version": "2026-11-17"
+  "bytes": 1537,
+  "sha256": "ffa3d9b2910a899585a5c7050ec16bef72e70ad5d16030ab2a8218ff445c1ebe",
+  "version": "2026-12-04"
  },
  "me": {
-  "bytes": 982,
-  "sha256": "2f133f644ef388a95c4dc0cf677cd192138f3cbee849a70148e7db959f3b921d",
-  "version": "2026-11-17"
+  "bytes": 1022,
+  "sha256": "5b0346ce28f62593ea5c7d7b79a4a34b61eb7d14b7f54983f6fd36b662585a8e",
+  "version": "2026-12-04"
  },
  "mg": {
   "bytes": 1299,
@@ -655,9 +655,9 @@
   "version": "2026-11-17"
  },
  "mm": {
-  "bytes": 1564,
-  "sha256": "5d9b80bf8bd4db4e86ff6ef947a82c180f4d5bcbe7f97416339327929e7a062c",
-  "version": "2026-11-17"
+  "bytes": 1624,
+  "sha256": "3ccb9129f76eddc3fb93ec1ac39e40777d043716fe61de06a0aa308f0d696e49",
+  "version": "2026-12-04"
  },
  "mn": {
   "bytes": 3374,
@@ -675,9 +675,9 @@
   "version": "2026-11-17"
  },
  "mq": {
-  "bytes": 550,
-  "sha256": "f46dc4c33c862779afe8c68744335d180544cfb9b7f3a431c3864933580ef545",
-  "version": "2026-11-17"
+  "bytes": 544,
+  "sha256": "4bcbec2141c5eac4ccd9c6056c34180c827a401f6b74745a1d07822f975411dc",
+  "version": "2026-12-04"
  },
  "mr": {
   "bytes": 619,
@@ -720,9 +720,9 @@
   "version": "2026-11-17"
  },
  "mz": {
-  "bytes": 1268,
-  "sha256": "85c7205dfa5a54e200e520c34e2c38a65024c6211c0510140bf3cf0735efafe0",
-  "version": "2026-11-17"
+  "bytes": 1333,
+  "sha256": "0b5ab533935eee0da58fe48d0db42a12bae243b35a070febb471dae61d0e6548",
+  "version": "2026-12-04"
  },
  "na": {
   "bytes": 382,
@@ -750,9 +750,9 @@
   "version": "2026-11-17"
  },
  "nl": {
-  "bytes": 8348,
-  "sha256": "57b1b2d00eba1029c662dec8e46dc4b2360db318fdb4bdab2ad6a7324e1dd063",
-  "version": "2026-11-17"
+  "bytes": 8589,
+  "sha256": "7fb777c66f778feeeb67a6be94c46cf57128c76e9ce0914dbf82adeb7aa91bbf",
+  "version": "2026-12-04"
  },
  "no": {
   "bytes": 2056,
@@ -790,9 +790,9 @@
   "version": "2026-11-17"
  },
  "pe": {
-  "bytes": 9495,
-  "sha256": "451152004a178c02e5eef787e5a6fb77cdea2cec0be4ac8772817a215e16a57b",
-  "version": "2026-11-17"
+  "bytes": 9532,
+  "sha256": "a168e8271540088fcda3bbdd90391fd75281607b27e9e701bdd40a72d9133993",
+  "version": "2026-12-04"
  },
  "pf": {
   "bytes": 271,
@@ -805,9 +805,9 @@
   "version": "2026-11-17"
  },
  "ph": {
-  "bytes": 3469,
-  "sha256": "ad211d6493e56f54099d3042f7abd7195aebff2b79292b1dc1bc5f17f4db97a8",
-  "version": "2026-11-17"
+  "bytes": 3436,
+  "sha256": "c9f8018ac33b58188e7937ed397a2eff29efdb3cf68da5581c557e53af8c9cac",
+  "version": "2026-12-04"
  },
  "pk": {
   "bytes": 4228,
@@ -815,9 +815,9 @@
   "version": "2026-11-17"
  },
  "pl": {
-  "bytes": 9961,
-  "sha256": "311753383768419ea22209f0bf5fb8e45cf13e0ad7bc55678a3aaf40e6dae254",
-  "version": "2026-11-17"
+  "bytes": 10045,
+  "sha256": "ebe3cf1b2d607cfa05d1f365da6b50c03215535aa3de0ece54c0bd96e1336fcf",
+  "version": "2026-12-04"
  },
  "pm": {
   "bytes": 174,
@@ -825,14 +825,14 @@
   "version": "2026-11-17"
  },
  "pr": {
-  "bytes": 3003,
-  "sha256": "191e3139970c68e9413d7d9a19fc473a3af6e6305c10d6bb0de133081c7b425e",
-  "version": "2026-11-17"
+  "bytes": 2582,
+  "sha256": "be301f54567f4004d8d6a78386fac15c5d7952f2cd5c0c80e985e84808cd4a72",
+  "version": "2026-12-04"
  },
  "ps": {
-  "bytes": 1196,
-  "sha256": "8bedfb5081408628ee7fce46f082d21b14b5efe56e1c44d0cc16f7c4732c350c",
-  "version": "2026-11-17"
+  "bytes": 1238,
+  "sha256": "02111b5a5cee77038186b4cae37818c7b4a205a6ce76dd6efebf8caa2d3f7185",
+  "version": "2026-12-04"
  },
  "pt": {
   "bytes": 3761,
@@ -840,14 +840,14 @@
   "version": "2026-11-17"
  },
  "pw": {
-  "bytes": 210,
-  "sha256": "0a83df0a209053b1a25ce4e7b23c509599d368d6afc785eeda1a6206706b13db",
-  "version": "2026-11-17"
+  "bytes": 217,
+  "sha256": "534d0575f32ff91d788a70c471f7c2820488b5cde2027e6e33d27c2304a25c0c",
+  "version": "2026-12-04"
  },
  "py": {
-  "bytes": 4051,
-  "sha256": "afbe01a9c7896f5c82fe05ba91036a4176e5076ab3213d89377361eea7f688f7",
-  "version": "2026-11-17"
+  "bytes": 4084,
+  "sha256": "bc15706db44aaf5c091592de95363edb773cb6f3b20c68f54152ecae67d3db36",
+  "version": "2026-12-04"
  },
  "qa": {
   "bytes": 2143,
@@ -860,29 +860,29 @@
   "version": "2026-11-17"
  },
  "ro": {
-  "bytes": 7621,
-  "sha256": "8c0cc31e10f3a3349aa454826511a7c7dd28b95eccd12bcfd02cba4283b1d2c4",
-  "version": "2026-11-17"
+  "bytes": 7914,
+  "sha256": "5be0a8adb7945ec911d65f6c61351d9900089615209755392a4fed6121e6787c",
+  "version": "2026-12-04"
  },
  "rs": {
-  "bytes": 8600,
-  "sha256": "57ec93eb2b4bb6beb448a032fa3cc2c2825639d8badbc73dcc866367a0808043",
-  "version": "2026-11-17"
+  "bytes": 8818,
+  "sha256": "86e6c65bba8407f574a22fd7b19e8ec154084529f3f54687c4559a224539579c",
+  "version": "2026-12-04"
  },
  "ru": {
-  "bytes": 26708,
-  "sha256": "c86580b1d04a4d93b69e35e6b291d975f22a88b196302e77cf533434d161bc24",
-  "version": "2026-11-17"
+  "bytes": 27516,
+  "sha256": "b6cd55f4f53fa0ee3fac4988d48b47ee1bfd3041de4a956123a4e6c31c4e7a36",
+  "version": "2026-12-04"
  },
  "rw": {
-  "bytes": 643,
-  "sha256": "4a6f559ad6fa9e2dea4425ea1fdbbe4597a77a431425ac56006c1cb29d49752a",
-  "version": "2026-11-17"
+  "bytes": 659,
+  "sha256": "252b60fe5dcff889309cfb7231b1ea007424a2287fb8a4f9fecf0fff634f2684",
+  "version": "2026-12-04"
  },
  "sa": {
-  "bytes": 4559,
-  "sha256": "acb859a3750d43bdff87b6719385dba0e641891e935d71c29612da04807ea0fb",
-  "version": "2026-11-17"
+  "bytes": 4588,
+  "sha256": "09e2f8237ac99c2244175ff630d54cf84ca8d94ea5060e16ffd6674ca6f2dbb2",
+  "version": "2026-12-04"
  },
  "sb": {
   "bytes": 207,
@@ -900,14 +900,14 @@
   "version": "2026-11-17"
  },
  "se": {
-  "bytes": 11438,
-  "sha256": "317e45c82e2ed595907b017b449a4695354ed2141dbc4ab0439361032f7ed25e",
-  "version": "2026-11-17"
+  "bytes": 9935,
+  "sha256": "e0fe45bc07e21bafd3ad7e4e2b3a3368898e82b3178ece412357d971cd1491ac",
+  "version": "2026-12-04"
  },
  "sg": {
-  "bytes": 2347,
-  "sha256": "dcb3f28ae6245e63bb5a16c0466dbda21407ee7e1327130cfca54c118bd008c6",
-  "version": "2026-11-17"
+  "bytes": 2259,
+  "sha256": "0dce02848da7741dfb12b1b6c350da70583583d18f452f7b4ea54b3cb4e8f968",
+  "version": "2026-12-04"
  },
  "sh": {
   "bytes": 136,
@@ -960,9 +960,9 @@
   "version": "2026-11-17"
  },
  "sv": {
-  "bytes": 2255,
-  "sha256": "3cb6285eee90dfcaa5baeb6661da7eb49694a199ccfd9fb1a7d1468d8345dadf",
-  "version": "2026-11-17"
+  "bytes": 2340,
+  "sha256": "4ee906c7f3c3a3fb22915bd90c41b3511756121d7e325e513754b7edc132649d",
+  "version": "2026-12-04"
  },
  "sx": {
   "bytes": 387,
@@ -995,9 +995,9 @@
   "version": "2026-11-17"
  },
  "th": {
-  "bytes": 5175,
-  "sha256": "1be30ffad6111d45a93519fb5b521ddf7beccad1494b2d209c2d91d1fc3ed014",
-  "version": "2026-11-17"
+  "bytes": 5142,
+  "sha256": "0df5b57dc41c0bbd656357cfc2ea150f16d8791faa4b6ca40bc75e26012c5b6f",
+  "version": "2026-12-04"
  },
  "tj": {
   "bytes": 606,
@@ -1025,14 +1025,14 @@
   "version": "2026-11-17"
  },
  "tr": {
-  "bytes": 9240,
-  "sha256": "bd5841c74cfc715a148eced5f385bea1f316955393878d452a925f66c56c9baf",
-  "version": "2026-11-17"
+  "bytes": 9445,
+  "sha256": "adce893e688823006a7cde0111b1250e32b31b3b2771762ccc6190e9a3723c18",
+  "version": "2026-12-04"
  },
  "tt": {
-  "bytes": 1224,
-  "sha256": "03923775baa3b62a608aeea29c965c6d33ff150c14e29c0828f62da74bbce490",
-  "version": "2026-11-17"
+  "bytes": 1251,
+  "sha256": "0b9beadaa48b1eff2d2892bfe49a8c8c95efaafb4fb969ee8ba695d6890ab715",
+  "version": "2026-12-04"
  },
  "tv": {
   "bytes": 170,
@@ -1050,24 +1050,24 @@
   "version": "2026-11-17"
  },
  "ua": {
-  "bytes": 12261,
-  "sha256": "933758ee295d9fecda0c884516c589a9740559e3259ae94984ae44fbcdc529b1",
-  "version": "2026-11-17"
+  "bytes": 12396,
+  "sha256": "b8e0a3c25b882bb18b82595f18c7ee192103a0ecdaab11aef5a44942aeea440b",
+  "version": "2026-12-04"
  },
  "ug": {
-  "bytes": 2229,
-  "sha256": "b763862fe10113901b9f506682d019da30bfcfe4c1d2f3abc80632e5042fa76f",
-  "version": "2026-11-17"
+  "bytes": 2277,
+  "sha256": "3b1c8f2fc1677ef0e423f2ffd092fd73aacaecbdda5516ea7f6558ce50d309ac",
+  "version": "2026-12-04"
  },
  "uk": {
-  "bytes": 14503,
-  "sha256": "8bc9833ad1f5f27e84735538ed9371d81bcd272fab23a33c9904f11cbe14ea2f",
-  "version": "2026-11-17"
+  "bytes": 14553,
+  "sha256": "4ef7980f7215bc419a761b6fbde0f343d43b1318e290365f22235d058dc43e45",
+  "version": "2026-12-04"
  },
  "us": {
-  "bytes": 122456,
-  "sha256": "2be46fa48ebbe5f48168994078efe0135b535cffc6cc38131a70bbdeea2dbee8",
-  "version": "2026-11-17"
+  "bytes": 123041,
+  "sha256": "adf7b122826ca071b3a8d756c4306cc91dc0221224890bde7683b5d2659e3219",
+  "version": "2026-12-04"
  },
  "uy": {
   "bytes": 3679,
@@ -1090,9 +1090,9 @@
   "version": "2026-11-17"
  },
  "ve": {
-  "bytes": 5144,
-  "sha256": "a250119d9c60c59212c949e19157b7ecf3b8dfecac64cd2d870c88c927a77b40",
-  "version": "2026-11-17"
+  "bytes": 5132,
+  "sha256": "f0dc8141214391cb544cb30ea601ab48adcd8b682e63917bae3d8802051cd0b0",
+  "version": "2026-12-04"
  },
  "vg": {
   "bytes": 238,
@@ -1105,9 +1105,9 @@
   "version": "2026-11-17"
  },
  "vn": {
-  "bytes": 4713,
-  "sha256": "8b50404458a37bbeabe1ce2dde59e3f299982afcfece480b5813f45d8f682adc",
-  "version": "2026-11-17"
+  "bytes": 4911,
+  "sha256": "69cd2da5389594d58bbab5e186bc2c662f2c0d758ed98f8590453f46184f6a2e",
+  "version": "2026-12-04"
  },
  "vu": {
   "bytes": 232,
